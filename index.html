@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> <span>Agrinho 2026</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#calculadora">Simulador Eco</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container hero-content">
+                <h1>Agro Forte, Futuro Sustentável</h1>
+                <p>O equilíbrio perfeito entre a alta produtividade no campo e a preservação do meio ambiente. Descubra como a tecnologia e a natureza caminham juntas.</p>
+                <a href="#pilares" class="btn-primary">Explorar Pilares</a>
+            </div>
+        </section>
+
+        <section id="pilares" class="pilares-section container">
+            <h2 class="section-title">O Equilíbrio na Prática</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-tractor"></i></div>
+                    <h3>Produção Eficiente</h3>
+                    <p>Uso de tecnologias de precisão, drones e maquinários inteligentes para produzir mais alimentos utilizando menos recursos e espaço.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <h3>Preservação Ativa</h3>
+                    <p>Práticas de rotação de culturas, plantio direto e manejo biológico que protegem o solo, os rios e a biodiversidade local.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-solar-panel"></i></div>
+                    <h3>Energia Limpa</h3>
+                    <p>Integração de fontes renováveis no campo, como biomassa e energia solar, reduzindo a pegada de carbono do agronegócio.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="calculadora" class="interactive-section">
+            <div class="container simulation-box">
+                <h2>Simulador de Impacto Sustentável</h2>
+                <p>Escolha uma prática agrícola e veja o impacto estimado no equilíbrio do planeta:</p>
+                
+                <div class="btn-group">
+                    <button class="btn-sim" onclick="simular('direto')">Plantio Direto</button>
+                    <button class="btn-sim" onclick="simular('drones')">Uso de Drones</button>
+                    <button class="btn-sim" onclick="simular('biologico')">Manejo Biológico</button>
+                </div>
+
+                <div id="resultado-simulacao" class="resultado-box">
+                    <p><em>Clique em um dos botões acima para ver o resultado da simulação.</em></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Projeto Agrinho - Desenvolvido para o Futuro do Planeta.</p>
+            <div class="github-link">
+                <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i> Ver no GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
